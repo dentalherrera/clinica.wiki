@@ -1,0 +1,1 @@
+Nuestra [clínica dental en velez malaga](http://www.clinicadentalherrera.es/) fue fundada en 2005 nuestra manera de ver la Odontología se basa en el desarrollo y utilización de las más modernas tecnologías en manos de un equipo caracterizado además de por su formación por su perfil humano. Gracias por elegir nuestra clínica para el cuidado de su boca y tratamiento dental.
